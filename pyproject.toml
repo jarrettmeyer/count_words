@@ -1,13 +1,9 @@
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
-
 [project]
 name = "count-words"
 version = "0.1.0"
 description = "A simple CLI tool to count words in text"
 authors = [
-    {name = "Your Name", email = "your.email@example.com"}
+    {name = "Jarrett Meyer", email = "jarrettmeyer@gmail.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.8"
@@ -33,6 +29,9 @@ Repository = "https://github.com/jarrettmeyer/delete-me"
 [tool.uv]
 dev-dependencies = [
     "pytest>=6.0",
-    "black",
-    "flake8",
+    "ruff",
 ]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

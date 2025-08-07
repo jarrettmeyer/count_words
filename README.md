@@ -11,12 +11,6 @@ uv sync
 uv run count-words "This is my example."
 ```
 
-### Traditional pip installation
-
-```bash
-pip install -e .
-```
-
 ## Usage
 
 ```bash
@@ -49,21 +43,3 @@ To run the CLI during development:
 ```bash
 uv run count-words "your text here"
 ```
-
-To run tests:
-
-```bash
-uv run pytest
-```
-
-### Traditional approach
-
-To install in development mode:
-
-```bash
-pip install -e .
-```
-
-## License
-
-MIT License

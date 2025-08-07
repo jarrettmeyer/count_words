@@ -72,8 +72,7 @@
 - **Runtime Dependencies:** None (uses only Python standard library)
 - **Development Dependencies:**
   - pytest (>=6.0) - Testing framework
-  - black - Code formatting
-  - flake8 - Code linting
+  - ruff - Code formatting and linting
 
 ### 3. Project Structure
 
@@ -136,25 +135,17 @@ The system implements two word counting approaches:
 
 ## Quality Assurance
 
-### Testing Strategy
-- Unit testing with pytest framework
-- Test-driven development approach
-- Comprehensive test suite covering:
-  - Basic functionality
-  - Edge cases
-  - Error conditions
-  - Different text formats
-
 ### Code Quality
+
 - Follows PEP 8 style guidelines
 - Type hints where appropriate
 - Comprehensive docstrings
-- Linting with flake8
-- Code formatting with black
+- Linting and formatting with ruff
 
 ## Deployment and Usage
 
 ### Installation Commands
+
 ```bash
 # Development setup
 uv sync
