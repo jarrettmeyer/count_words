@@ -1,0 +1,5 @@
+# No external dependencies required for basic functionality
+# Development dependencies would include:
+# pytest>=6.0
+# flake8
+# black
